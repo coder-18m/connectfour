@@ -1,1 +1,1 @@
-A fun Connect Four game made with Java!
+# A fun Connect Four game made with Java!
